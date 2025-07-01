@@ -1,0 +1,9 @@
+quiz:
+  questions:
+    - title: "Quel outil permet de rechercher des informations sur les appareils connectés à Internet ?"
+      options:
+        - item: "Shodan"
+          correct: true
+        - item: "Google Recherche Avancée"
+        - item: "Epieos"
+        - item: "Application Locale 1"

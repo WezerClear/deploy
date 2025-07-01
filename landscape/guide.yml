@@ -1,0 +1,9 @@
+guide:
+  - title: "Introduction"
+    content: |
+      Bienvenue dans mon paysage personnalisé. Ce site présente une sélection d'outils utiles pour diverses tâches.
+  - title: "Catégories"
+    content: |
+      - **Surveillance** : Outils pour la surveillance réseau.
+      - **Recherche** : Outils pour la recherche avancée.
+      - **Applications locales** : Applications hébergées localement.
